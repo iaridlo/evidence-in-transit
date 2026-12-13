@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bukti dalam perjalanan: dari laboratorium ke meja kebijakan</title>
+<meta name="claude:search" content="Esai naratif dwibahasa (Indonesia dan Inggris) tentang rencana seorang dosen kebijakan kesehatan membangun bidang keilmuan baru, mediasi bukti kesehatan melalui redaksi, platform digital, dan algoritma (mediatisasi dan platformisasi): asal-usul, kesenjangan antara studi komunikasi sains dan media dan studi kebijakan berbasis bukti, konsep inti dan tipologi relasi ilmuwan–jurnalis, tiga pilar riset, tiga fase 2027–2036, program riset dengan empat klaster, dan identitas akademik Mediated Evidence in Health Policy dengan tiga dimensi pengetahuan dan lima basis keilmuan. Dibuka dengan animasi partikel bukti yang melewati ruang redaksi menuju kebijakan. Gaya majalah esai, kertas krem dan hijau toska tua.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;1,6..72,300;1,6..72,400&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#f6f2ea,#101617);--ink:light-dark(#1b1d1f,#e7ecea);--mute:light-dark(#5f625f,#9eaaa8);
+--rule:light-dark(#d8d1c3,#2b3634);--teal:light-dark(#0b5d63,#6cb8bc);--deep:#08474c;--acc:light-dark(#c4421f,#f08262);
+--soft:light-dark(#ebe5d8,#182321)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.62 Newsreader,Georgia,serif;font-optical-sizing:auto;overflow-x:clip}
+.sans,.kick,figcaption,.sn,nav,.lang,table,.meta{font-family:"IBM Plex Sans Condensed",system-ui,sans-serif}
+html[data-lang=id] .en,html[data-lang=en] .id{display:none!important}
+a{color:var(--teal);text-underline-offset:3px}
+.lang{position:fixed;top:14px;right:14px;z-index:9;display:flex;background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:3px;font-size:14px}
+.lang button{all:unset;cursor:pointer;padding:6px 14px;border-radius:999px;color:var(--mute);letter-spacing:.06em}
+.lang button[aria-pressed=true]{background:var(--teal);color:var(--paper)}
+.lang button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+/* hero */
+.hero{background:var(--deep);color:#eef5f3;padding:clamp(56px,8vw,110px) max(5vw,18px) 0;position:relative}
+.hero .in{max-width:1180px;margin:0 auto}
+.kick{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:#a9cfcc}
+.hero h1{font-weight:300;font-size:clamp(44px,8.4vw,112px);line-height:.98;letter-spacing:-.02em;margin:.25em 0 .3em;max-width:13ch}
+.hero h1 .sub{display:block;font-size:.36em;line-height:1.15;letter-spacing:0;margin-top:.35em;color:#d3e6e3;font-style:italic}
+.hero h1 em{font-style:italic;color:#f4a387}
+.dek{font-size:clamp(20px,2.2vw,25px);line-height:1.45;color:#d3e6e3;max-width:40ch;margin:0;font-weight:300}
+.meta{font-size:14px;color:#a9cfcc;margin-top:22px}
+.stage{position:relative;margin-top:clamp(30px,5vw,56px);height:clamp(220px,30vw,340px)}
+#flow{position:absolute;inset:0;width:100%;height:100%;display:block}
+.zones{position:absolute;inset:auto 0 0 0;display:grid;grid-template-columns:38fr 24fr 38fr;font-family:"IBM Plex Sans Condensed",sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#a9cfcc;border-top:1px solid #ffffff2e}
+@media(max-width:620px){.hero{padding-top:76px}}
+.zones span{padding:10px 0 14px}.zones span:nth-child(2){text-align:center;color:#f4a387}.zones span:last-child{text-align:right}
+/* essay */
+main{padding:0 max(5vw,18px) 40px}
+.col{max-width:36rem;margin:0 auto;position:relative}
+
+.ch{margin-top:clamp(64px,9vw,120px)}
+.ch header{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:baseline;border-top:1px solid var(--ink);padding-top:14px;margin-bottom:26px}
+.num{font-size:22px;font-family:"IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;color:var(--acc)}
+h2{font-weight:300;font-size:clamp(32px,4.4vw,50px);line-height:1.04;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2 em{font-style:italic}
+p{margin:0 0 1.05em;text-wrap:pretty}
+.drop::first-letter{float:left;font-size:4.6em;line-height:.82;padding:.06em .1em 0 0;color:var(--teal);font-weight:300}
+.sn{font-size:14.5px;line-height:1.45;color:var(--mute);border-left:2px solid var(--acc);padding:2px 0 2px 12px;margin:-.2em 0 1.4em}
+@media(min-width:1180px){.sn{position:absolute;right:-19rem;width:15rem;margin:0;border-left:0;border-top:2px solid var(--acc);padding:8px 0 0}}
+blockquote{margin:1.6em 0;padding:0;font-size:clamp(27px,3.3vw,36px);line-height:1.2;font-style:italic;font-weight:300;color:var(--teal);text-wrap:balance}
+@media(min-width:1180px){blockquote{margin-inline:-4rem}}
+ol.q{list-style:none;padding:0;margin:1.2em 0 1.6em;counter-reset:q}
+ol.q li{counter-increment:q;padding:12px 0 12px 46px;border-top:1px solid var(--rule);position:relative;font-style:italic}
+ol.q li::before{content:counter(q,lower-roman);position:absolute;left:0;top:13px;font:500 14px "IBM Plex Sans Condensed",sans-serif;color:var(--acc);letter-spacing:.1em}
+figure{margin:2em 0}
+@media(min-width:1180px){figure.wide{margin-inline:-9rem}}
+figcaption{font-size:14.5px;color:var(--mute);line-height:1.45;margin-top:10px}
+svg text{font-family:"IBM Plex Sans Condensed",sans-serif}
+.typ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--rule)}
+@media(max-width:620px){.typ{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.typ div{padding:14px 12px 16px 0;border-bottom:1px solid var(--rule)}
+.typ svg{width:100%;height:64px;display:block}
+.typ b{display:block;font-family:"IBM Plex Sans Condensed",sans-serif;font-weight:600;font-size:15px;margin-top:6px}
+.typ small{display:block;font-family:"IBM Plex Sans Condensed",sans-serif;font-size:13.5px;color:var(--mute);line-height:1.35}
+.pil{display:grid;gap:0}
+.pil div{display:grid;grid-template-columns:52px 1fr;gap:4px 14px;align-items:center;padding:16px 0;border-top:1px solid var(--rule)}
+.pil i{font-style:normal;font-size:42px;line-height:1;color:var(--teal);font-weight:300}
+.pil b{font-weight:600;font-size:20px;line-height:1.3}
+.pil span{font-size:17px;color:var(--mute);line-height:1.5}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative}
+@media(max-width:760px){.phases{grid-template-columns:minmax(0,1fr)}}
+.phases>div{padding:0 18px 18px 0;position:relative}
+.phases .bar{height:10px;background:var(--teal);margin:0 0 14px;opacity:var(--o)}
+.phases .w{font:500 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.phases h3{font-weight:400;font-size:27px;margin:.1em 0 .35em;font-style:italic}
+.phases ul{margin:0;padding-left:1.05em;font-size:16.5px;line-height:1.45}
+.phases li{margin-bottom:.35em}
+.phases .g{font:14px/1.4 "IBM Plex Sans Condensed",sans-serif;margin-top:10px;padding-top:8px;border-top:1px dashed var(--rule)}
+.phases .g b{color:var(--acc);font-weight:600}
+.now .w::after{content:" · sekarang";color:var(--acc)}
+html[data-lang=en] .now .w::after{content:" · now"}
+table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.35}
+th{text-align:left;font-weight:500;color:var(--mute);font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:0 8px 8px 0;border-bottom:1px solid var(--ink)}
+td{padding:10px 8px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td:not(:first-child),th:not(:first-child){text-align:right;white-space:nowrap}
+td:last-child{color:var(--teal);font-weight:600}
+.scroll{overflow-x:auto}
+.risk{display:grid;gap:0}
+.risk div{padding:14px 0;border-top:1px solid var(--rule)}
+.risk b{display:block;font-weight:600}
+.risk span{color:var(--mute);font-size:18px}
+.coda{background:var(--soft);margin:clamp(64px,9vw,120px) calc(-1 * max(5vw,18px)) 0;padding:clamp(48px,7vw,90px) max(5vw,18px)}
+.coda .stm{font-size:clamp(26px,3.2vw,34px);line-height:1.25;font-weight:300;color:var(--teal);margin-bottom:.9em;text-wrap:balance}
+.refs{font-size:15.5px;line-height:1.5;padding-left:1.2em;font-family:"IBM Plex Sans Condensed",sans-serif}
+.refs li{margin-bottom:.5em}
+.clu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}
+@media(max-width:620px){.clu{grid-template-columns:minmax(0,1fr)}}
+.clu div{padding:18px 20px 20px 0;border-bottom:1px solid var(--rule)}
+.clu div:nth-child(odd){border-right:1px solid var(--rule)}.clu div:nth-child(even){padding-left:20px}
+@media(max-width:620px){.clu div:nth-child(odd){border-right:0}.clu div:nth-child(even){padding-left:0}}
+.clu i{font:500 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.12em;color:var(--acc);font-style:normal}
+.clu b{display:block;font-weight:400;font-size:25px;line-height:1.15;margin:.2em 0 .35em}
+.clu span{display:block;font-style:italic;color:var(--mute);font-size:18px;line-height:1.4}
+.pos{background:var(--deep);color:#eef5f3;padding:clamp(24px,4vw,40px);margin:1.4em 0}
+.pos .t1{font-size:clamp(30px,4vw,44px);font-weight:300;line-height:1.05}
+.pos .t2{font:500 15px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#f4a387;margin:.7em 0 1em}
+.pos p{font-style:italic;color:#d3e6e3;margin:0;font-size:20px}
+.dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:d}
+@media(max-width:760px){.dims{grid-template-columns:minmax(0,1fr)}}
+.dims div{position:relative;padding:18px 26px 20px 18px;border-top:4px solid var(--teal);background:color-mix(in srgb,var(--teal) 6%,transparent);margin-right:14px}
+.dims div.hot{border-top-color:var(--acc);background:color-mix(in srgb,var(--acc) 9%,transparent)}
+.dims div:not(:last-child)::after{content:"→";position:absolute;right:-16px;top:50%;transform:translateY(-50%);font:20px "IBM Plex Sans Condensed",sans-serif;color:var(--mute)}
+@media(max-width:760px){.dims div{margin:0 0 22px}.dims div:not(:last-child)::after{content:"↓";right:auto;left:18px;top:auto;bottom:-24px;transform:none}}
+.dims i{font:500 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.12em;color:var(--acc);font-style:normal}
+.dims b{display:block;font-weight:400;font-size:24px;line-height:1.15;margin:.25em 0 .4em}
+.dims span{display:block;font-style:italic;color:var(--mute);font-size:17.5px;line-height:1.4}
+.dims em{display:inline-block;margin-top:10px;font:500 12.5px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);font-style:normal}
+.eco{border-top:1px solid var(--ink)}
+.eco .r{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--rule);align-items:center}
+@media(max-width:620px){.eco .r{grid-template-columns:minmax(0,1fr);gap:8px}}
+.eco .h b{display:block;font-weight:400;font-size:23px;line-height:1.1}
+.eco .h small{font:500 12.5px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.eco .c{display:flex;flex-wrap:wrap;gap:8px}
+.eco .c span{font:15px "IBM Plex Sans Condensed",sans-serif;padding:5px 12px;border:1px solid var(--teal);border-radius:999px;color:var(--teal)}
+.eco .c span.j{background:var(--teal);color:var(--paper)}
+.case{border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 7%,transparent);padding:22px 24px 8px;margin:1.6em 0 1.8em}
+@media(min-width:1180px){.case{margin-inline:-4rem}}
+.case .lbl{font:500 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.case h3{font-weight:400;font-size:clamp(24px,2.8vw,30px);line-height:1.15;margin:.3em 0 .5em;font-style:italic}
+footer{font:14px "IBM Plex Sans Condensed",sans-serif;color:var(--mute);padding:28px max(5vw,18px) 48px;max-width:36rem;margin:0 auto}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="lang" role="group" aria-label="Bahasa / Language"><button type="button" data-l="id" aria-pressed="true">ID</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+
+<section class="hero">
+ <div class="in">
+  <div class="kick"><span class="id">Rencana pengembangan keilmuan · Ilham Akhsanu Ridlo</span><span class="en">A plan for scholarly development · Ilham Akhsanu Ridlo</span></div>
+  <h1><span class="id">Bukti dalam <em>perjalanan</em><span class="sub">dari laboratorium ke meja kebijakan</span></span><span class="en">Evidence in <em>transit</em><span class="sub">from the laboratory to the policy table</span></span></h1>
+  <p class="dek"><span class="id">Bukti kesehatan tidak berjalan lurus dari laboratorium ke keputusan. Ia dipadatkan, dinegosiasikan, diperkuat, atau hilang di tengah jalan. Esai ini menjelaskan bidang yang ingin saya bangun untuk mempelajari perjalanan itu.</span><span class="en">Health evidence does not travel in a straight line from the study to the decision. It is compressed, negotiated, amplified, or lost on the way. This essay sets out the field I intend to build to study that journey.</span></p>
+  <div class="stage" aria-hidden="true"><canvas id="flow"></canvas>
+   <div class="zones"><span class="id">Bukti</span><span class="en">Evidence</span><span class="id">Ruang mediasi</span><span class="en">Mediation</span><span class="id">Kebijakan</span><span class="en">Policy</span></div>
+  </div>
+ </div>
+</section>
+
+<main>
+<div class="col">
+
+<section class="ch" id="asal">
+ <header><span class="num">I</span><h2><span class="id">Dua dunia yang lama berjalan <em>sejajar</em></span><span class="en">Two worlds that ran in <em>parallel</em></span></h2></header>
+ <div class="id">
+  <p class="drop">Saya belajar kebijakan kesehatan sejak 2004 di Universitas Airlangga, dari sarjana kesehatan masyarakat sampai magister administrasi dan kebijakan kesehatan, lalu mengajar di departemen yang sama sejak 2015. Karya kebijakan saya lahir dari tradisi itu, antara lain tentang tantangan kebijakan kesehatan mental di masa pandemi (Ridlo, 2020) dan penerimaan publik terhadap Jaminan Kesehatan Nasional (Zein, Putri, &amp; Ridlo, 2020). Di luar kampus, saya menulis untuk The Conversation Indonesia, The Jakarta Post, dan Kompas, mendirikan ScienceWatchdog.id, dan bergiat di komunitas jurnalis sains. Selama bertahun-tahun, dua dunia ini berjalan sejajar.</p>
+  <p>Pandemi mempertemukan keduanya. Pada 2021 saya memulai studi doktoral Communication and Media Studies di LMU Munich, dibimbing Thomas Hanitzsch dan Constanze Rossmann, untuk meneliti bagaimana ilmuwan dan jurnalis di Indonesia menegosiasikan bukti selama komunikasi sains pandemi (Ridlo, dalam persiapan). Sejak itu keduanya mulai bertemu dalam riset saya, misalnya dalam analisis isu kesehatan pada pemberitaan kampanye pemilihan gubernur (Ridlo, 2023) dan peran jurnalisme dalam advokasi politik kebijakan kesehatan (Ridlo, 2024). Pertanyaan yang tumbuh dari sana ternyata lebih luas dari pandemi: mengapa sebagian bukti memperoleh otoritas di ruang publik dan di ruang kebijakan, sementara bukti lain hilang sebelum sampai?</p>
+  <p>Saya tidak ingin menjawabnya dengan berpindah identitas dari akademisi kebijakan menjadi akademisi komunikasi. Saya ingin membangun ruang di antara keduanya, dan menjadikan departemen kebijakan kesehatan sebagai rumahnya.</p>
+ </div>
+ <div class="en">
+  <p class="drop">I have studied health policy since 2004 at Universitas Airlangga, from a bachelor's in public health to a master's in health policy and administration, and have taught in the same department since 2015. My policy work comes from that tradition, including mental health policy challenges during the pandemic (Ridlo, 2020) and public acceptance of Indonesia’s national health insurance (Zein, Putri, &amp; Ridlo, 2020). Outside the university I write for The Conversation Indonesia, The Jakarta Post and Kompas, founded ScienceWatchdog.id, and work with science journalists. For years these two worlds ran side by side.</p>
+  <p>The pandemic brought them together. In 2021 I began a doctorate in Communication and Media Studies at LMU Munich, supervised by Thomas Hanitzsch and Constanze Rossmann, on how scientists and journalists in Indonesia negotiated evidence during pandemic science communication (Ridlo, in preparation). Since then the two have begun to meet in my research, for instance in an analysis of health issues in gubernatorial campaign news (Ridlo, 2023) and in the role of journalism in the political advocacy of health policy (Ridlo, 2024). The question that grew out of it was wider than the pandemic: why does some evidence gain authority in public and in policy, while other evidence disappears before it arrives?</p>
+  <p>I do not want to answer it by trading one identity for another, policy scholar for communication scholar. I want to build the space between them, with the health policy department as its home.</p>
+ </div>
+</section>
+
+<section class="ch" id="celah">
+ <header><span class="num">II</span><h2><span class="id">Setiap tradisi berhenti di <em>tepinya sendiri</em></span><span class="en">Each tradition stops at <em>its own shore</em></span></h2></header>
+ <div class="id">
+  <p>Dua tradisi besar membahas wilayah ini, tetapi masing-masing berhenti sebelum sampai ke seberang. Studi kebijakan berbasis bukti bertanya mengapa bukti dipakai atau diabaikan, dan cenderung memperlakukan media sebagai latar. Parkhurst (2016) menunjukkan bahwa penggunaan bukti selalu politis, tetapi analisisnya berpusat pada birokrasi dan lembaga penasihat. Studi komunikasi sains dan media, dari jurnalisme sains hingga riset tentang bukti ilmiah di platform digital, meneliti bagaimana sains tampil dan beredar di media dan ruang digital, tetapi umumnya berhenti pada publik dan jarang mengikuti bukti sampai ke proses kebijakan (Könneker, 2017; Peters, 2013). Riset media dan kebijakan kesehatan, yang paling dekat dengan jembatan di antara keduanya, mengukur efek liputan terhadap opini dan agenda, bukan negosiasi yang terjadi sebelum berita ada (Gollust, Fowler, &amp; Niederdeppe, 2019).</p>
+ </div>
+ <div class="en">
+  <p>Two large traditions cover this ground, and each stops before reaching the other side. Evidence-informed policy studies ask why evidence is used or ignored, and tend to treat the media as background. Parkhurst (2016) shows that using evidence is always political, but his analysis centres on bureaucracies and advisory bodies. Science communication and media studies, from science journalism to research on scientific evidence on digital platforms, examine how science appears and circulates in the media and digital spaces, but usually stop at the public and rarely follow evidence into the policy process (Könneker, 2017; Peters, 2013). Research on media and health policy, the closest thing to a bridge between them, measures the effects of coverage on opinion and agendas, not the negotiation that happens before a story exists (Gollust, Fowler, &amp; Niederdeppe, 2019).</p>
+ </div>
+ <figure class="wide">
+  <div class="scroll"><svg id="gap" style="min-width:640px;display:block" viewBox="0 0 860 250" role="img" aria-labelledby="gapT"><title id="gapT">Diagram kesenjangan antara studi komunikasi sains dan media dan studi kebijakan berbasis bukti</title></svg></div>
+ </figure>
+ <div class="id">
+  <p>Tetangga terdekat adalah biomediatisasi (Briggs &amp; Hallin, 2016), yang memperlihatkan bagaimana pengetahuan medis dan media saling membentuk. Bidang yang saya usulkan harus berdiri berbeda darinya: fokusnya bukan representasi penyakit, melainkan jalur bukti dari produsennya ke keputusan kebijakan, dengan relasi ilmuwan dan jurnalis sebagai simpul yang menentukan.</p>
+  <p>Hampir seluruh literatur itu berbasis data Amerika Utara dan Eropa. Di Global South, ruang redaksi lebih rapuh, lembaga riset lebih bergantung pada negara, dan platform digital sering menjadi sumber informasi utama. Di sana mekanisme ini hampir belum dipetakan.</p>
+  <blockquote>Ruang di antara laboratorium dan meja kebijakan, tempat bukti memperoleh atau kehilangan otoritas, adalah objek studi tersendiri.</blockquote>
+ </div>
+ <div class="en">
+  <p>The nearest neighbour is biomediatization (Briggs &amp; Hallin, 2016), which shows how medical knowledge and the media shape each other. The field I propose has to stand apart from it: its focus is not the representation of disease but the path evidence takes from its producers to a policy decision, with the scientist–journalist relationship as the node that decides the outcome.</p>
+  <p>Nearly all of this literature rests on North American and European data. In the Global South, newsrooms are more fragile, research institutions depend more on the state, and digital platforms are often the main source of information. There, these mechanisms are barely mapped.</p>
+  <blockquote>The space between the study and the policy table, where evidence gains or loses authority, is an object of study in its own right.</blockquote>
+ </div>
+</section>
+
+<section class="ch" id="konsep">
+ <header><span class="num">III</span><h2><span class="id">Mediasi bukti kesehatan</span><span class="en">Health evidence mediation</span></h2></header>
+ <div class="id">
+  <p>Nama kerja yang saya pakai adalah <i>mediasi bukti kesehatan</i>: studi tentang bagaimana bukti kesehatan memperoleh, kehilangan, atau mengubah otoritasnya saat bergerak dari produsen pengetahuan, melalui jurnalisme, platform digital, dan aktor perantara lainnya, ke proses kebijakan.</p>
+ </div>
+ <div class="en">
+  <p>My working name is <i>health evidence mediation</i>: the study of how health evidence gains, loses or changes its authority as it moves from those who produce knowledge, through journalism, digital platforms and other intermediaries, into policy.</p>
+ </div>
+ <div class="case">
+  <div class="id"><div class="lbl">Studi kasus</div><h3>Komunikasi sains pandemi COVID-19 di Indonesia</h3><p>Konsep ini berangkat dari studi kasus empiris dalam disertasi saya tentang relasi ilmuwan dan jurnalis selama komunikasi sains pandemi COVID-19 di Indonesia (Ridlo, dalam persiapan). Pandemi menghadirkan ketidakpastian ilmiah yang tinggi, tekanan waktu yang ekstrem, dan taruhan kebijakan yang besar sekaligus. Dalam kondisi itu, mekanisme yang biasanya tersembunyi menjadi terlihat: bagaimana bukti ditawar, dipadatkan, dan diberi otoritas sebelum sampai ke publik dan pembuat kebijakan.</p></div>
+  <div class="en"><div class="lbl">Case study</div><h3>Pandemic science communication in Indonesia</h3><p>The concept starts from the empirical case study in my dissertation on scientist–journalist relations during COVID-19 science communication in Indonesia (Ridlo, in preparation). The pandemic combined high scientific uncertainty, extreme time pressure and high policy stakes. Under those conditions, mechanisms that usually stay hidden became visible: how evidence is bargained over, compressed and granted authority before it reaches the public and policymakers.</p></div>
+ </div>
+ <div class="id">
+  <p>Studi kasus itu menghasilkan dua temuan konseptual. Pertama, relasi ilmuwan dan jurnalis bukan transfer satu arah. Disertasi saya merumuskan enam bentuk relasi di antara keduanya.</p>
+ </div>
+ <div class="en">
+  <p>The case study produced two conceptual findings. First, the relationship between scientists and journalists is not one-way transfer. The dissertation sets out six forms it takes.</p>
+ </div>
+ <figure class="wide"><div class="typ" id="typ"></div>
+  <figcaption><span class="id">I = ilmuwan, J = jurnalis. Tipologi dari studi kasus pandemi (Ridlo, dalam persiapan).</span><span class="en">S = scientist, J = journalist. Typology from the pandemic case study (Ridlo, in preparation).</span></figcaption>
+ </figure>
+ <div class="id">
+  <p>Kedua, <i>kompresi epistemik di bawah tekanan algoritmik</i>: selama pandemi, bukti yang kompleks dipadatkan agar bertahan dalam logika platform, dan pemadatan itu mengubah apa yang dianggap pasti. Esai teoretis kemudian memperluas kedua temuan ini menjadi gagasan <i>refleksivitas dua arah</i> (Ridlo, 2026): proses timbal balik ketika ilmuwan dan jurnalis memeriksa asumsi epistemik, kendala institusional, dan tanggung jawab komunikatif masing-masing, dalam empat dimensi, yaitu epistemik, institusional, komunikatif, dan struktural.</p>
+  <div class="kick" style="color:var(--acc);margin:2.2em 0 .8em">Dari kasus ke ekosistem</div>
+  <p>Kasus pandemi juga memperlihatkan bahwa ruang redaksi bukan satu-satunya perantara, dan makin sering bukan yang utama. Teori mediatisasi menjelaskan sebabnya: institusi sosial, termasuk sains, kesehatan, dan politik, kian menyesuaikan diri dengan logika media, sehingga media bukan sekadar saluran melainkan kekuatan yang membentuk cara institusi bekerja (Hjarvard, 2008; Strömbäck, 2008). Dalam mediatisasi mendalam, praktik sosial berlangsung melalui infrastruktur digital yang saling terhubung (Couldry &amp; Hepp, 2016; Hepp, 2020). Sains pun ikut termediatisasi ketika ilmuwan dan lembaga riset menyesuaikan diri dengan kriteria perhatian media (Weingart, 1998).</p>
+  <p>Platformisasi menambahkan lapisan yang lebih tajam. Platform digital menata komunikasi melalui datafikasi, komodifikasi, dan seleksi algoritmik (Poell, Nieborg, &amp; van Dijck, 2019; van Dijck, Poell, &amp; de Waal, 2018). Dalam sistem media yang hibrida, batas antara jurnalisme, humas lembaga, kreator konten, dan ilmuwan-influencer menjadi kabur (Chadwick, 2013). Perubahan ini dapat dibaca sebagai transformasi digital tatanan pengetahuan: urutan fase pengetahuan makin cair, peran profesional terbuka bagi aktor baru, dan hierarki otoritas epistemik merata (Neuberger dkk., 2023).</p>
+ </div>
+ <div class="en">
+  <p>Second, <i>epistemic compression under algorithmic pressure</i>: during the pandemic, complex evidence was condensed to survive platform logic, and the condensing changed what counted as certain. A theoretical essay then extended both findings into the idea of <i>two-way reflexivity</i> (Ridlo, 2026): a reciprocal process in which scientists and journalists interrogate their own epistemic assumptions, institutional constraints and communicative responsibilities, across four dimensions: epistemic, institutional, communicative and structural.</p>
+  <div class="kick" style="color:var(--acc);margin:2.2em 0 .8em">From case to ecosystem</div>
+  <p>The pandemic case also showed that the newsroom is not the only intermediary, and increasingly not the main one. Mediatization theory explains why: social institutions, including science, health and politics, adapt to media logic, so that the media are not merely channels but forces that shape how institutions work (Hjarvard, 2008; Strömbäck, 2008). Under deep mediatization, social practice runs through interconnected digital infrastructures (Couldry &amp; Hepp, 2016; Hepp, 2020). Science itself becomes mediatized as scientists and research institutions orient towards media attention (Weingart, 1998).</p>
+  <p>Platformization adds a sharper layer. Digital platforms organise communication through datafication, commodification and algorithmic selection (Poell, Nieborg, &amp; van Dijck, 2019; van Dijck, Poell, &amp; de Waal, 2018). In a hybrid media system, the lines between journalism, institutional PR, content creators and scientist-influencers blur (Chadwick, 2013). This can be read as a digital transformation of the knowledge order: phases of knowledge become more fluid, professional roles open to new actors, and hierarchies of epistemic authority flatten (Neuberger et al., 2023).</p>
+ </div>
+ <figure class="wide"><div class="eco" id="eco"></div>
+  <figcaption><span class="id">Tiga lapisan ekosistem mediasi bukti kesehatan, diolah dari Hjarvard (2008), Poell dkk. (2019), dan Chadwick (2013).</span><span class="en">Three layers of the health evidence mediation ecosystem, adapted from Hjarvard (2008), Poell et al. (2019) and Chadwick (2013).</span></figcaption>
+ </figure>
+ <div class="id">
+  <p>Peta aktornya dapat dibaca melalui model aktor komunikasi sains dari Könneker (2017). Dalam model itu, tiga kelompok inti, yaitu ilmuwan yang berkomunikasi, humas lembaga riset, dan jurnalis, saling berinteraksi secara bilateral, dan masing-masing juga berkomunikasi langsung dengan masyarakat. Jurnalis berada di luar sistem sains, sehingga dapat meliput secara independen dan kritis. Ruang publik yang terjaring menambahkan aktor lain, dari blogger, YouTuber, podcaster, dan influencer hingga politisi. Saya mengadaptasi model ini dengan dua tambahan: lapisan platform yang menyaring arus komunikasi para aktor baru, dan pembuat kebijakan sebagai tujuan yang menjadi pusat perhatian bidang ini.</p>
+ </div>
+ <div class="en">
+  <p>The actors can be mapped with Könneker's (2017) actor model of science communication. In that model, three core groups, communicating scientists, research institutions' press offices and journalists, interact bilaterally, and each also communicates directly with society. Journalists sit outside the science system, which lets them report independently and critically. The networked public sphere adds further actors, from bloggers, YouTubers, podcasters and influencers to politicians. I adapt the model with two additions: a platform layer that filters the communication of the new actors, and policymakers as the destination at the centre of this field.</p>
+ </div>
+ <figure class="wide">
+  <div class="scroll"><svg id="act" style="min-width:640px;display:block" viewBox="0 0 860 470" role="img" aria-label="Aktor dalam ekosistem mediasi bukti kesehatan"></svg></div>
+  <figcaption><span class="id">Aktor dalam ekosistem mediasi bukti kesehatan. Diadaptasi dari model aktor komunikasi sains Könneker (2017); lapisan platform dan pembuat kebijakan adalah tambahan penulis.</span><span class="en">Actors in the health evidence mediation ecosystem. Adapted from Könneker's (2017) actor model of science communication; the platform layer and policymakers are the author's additions.</span></figcaption>
+ </figure>
+ <div class="id">
+  <p>Karena itu saya memahami mediasi bukti kesehatan sebagai sebuah ekosistem, bukan satu ruang. Relasi ilmuwan dan jurnalis yang saya teliti dalam kasus pandemi tetap menjadi simpul penting, tetapi kini hanya salah satu jalur di antara beberapa jalur lain. Dari sini lahir empat pertanyaan yang menjadi inti agenda bidang ini:</p>
+  <ol class="q">
+   <li>Mengapa sebagian bukti masuk ke proses kebijakan, sementara bukti lain diabaikan?</li>
+   <li>Bagaimana media, platform, dan aktor politik membentuk persepsi publik tentang masalah kesehatan?</li>
+   <li>Siapa yang berwenang mendefinisikan masalah kesehatan?</li>
+   <li>Bagaimana ketimpangan akses terhadap pengetahuan memengaruhi keadilan kebijakan?</li>
+  </ol>
+ </div>
+ <div class="en">
+  <p>I therefore understand health evidence mediation as an ecosystem, not a single room. The scientist–journalist relationship I studied in the pandemic case remains an important node, but it is now one pathway among several. Four questions follow and form the core of the field's agenda:</p>
+  <ol class="q">
+   <li>Why does some evidence enter policymaking while other evidence is ignored?</li>
+   <li>How do the media, platforms and political actors shape public perception of health problems?</li>
+   <li>Who holds the authority to define a health problem?</li>
+   <li>How does unequal access to knowledge affect the fairness of policy?</li>
+  </ol>
+ </div>
+</section>
+
+<section class="ch" id="pilar">
+ <header><span class="num">IV</span><h2><span class="id">Tiga pilar, satu <em>rumah disiplin</em></span><span class="en">Three pillars, one <em>disciplinary home</em></span></h2></header>
+ <div class="id">
+  <p>Agenda ini bertumpu pada tiga pilar yang masing-masing sudah punya karya terbit. Pilar pertama memberi kebaruan. Pilar kedua dan ketiga memberi legitimasi di disiplin kebijakan kesehatan, tempat bidang ini harus diakui lebih dulu.</p>
+  <div class="pil">
+   <div><i>1</i><b>Mediasi bukti dan otoritas epistemik</b></div>
+   <div><i>2</i><b>Media, agenda, dan politik kebijakan kesehatan</b></div>
+   <div><i>3</i><b>Legitimasi, tata kelola, dan keadilan</b></div>
+  </div>
+ </div>
+ <div class="en">
+  <p>The agenda rests on three pillars, each with published work behind it. The first supplies novelty. The second and third supply legitimacy in health policy, the discipline that must recognise the field first.</p>
+  <div class="pil">
+   <div><i>1</i><b>Evidence mediation and epistemic authority</b></div>
+   <div><i>2</i><b>Media, agenda-setting and the politics of health policy</b></div>
+   <div><i>3</i><b>Legitimacy, governance and equity</b></div>
+  </div>
+ </div>
+</section>
+
+<section class="ch" id="lahir">
+ <header><span class="num">V</span><h2><span class="id">Bagaimana sebuah bidang <em>lahir</em></span><span class="en">How a field is <em>born</em></span></h2></header>
+ <div class="id">
+  <p>Bidang keilmuan tidak lahir dari satu artikel cemerlang. Frickel dan Gross (2005) menunjukkan bahwa gerakan intelektual berhasil bila merumuskan ketidakpuasan yang tajam terhadap arus utama, menarik aktor berstatus tinggi, menguasai ruang mobilisasi seperti konferensi, jurnal, dan program studi, serta membingkai agendanya agar beresonansi. Health Policy and Systems Research sendiri dibangun dengan cara itu, lewat perumusan pertanyaan bersama yang bisa dipakai banyak orang (Sheikh dkk., 2011).</p>
+  <p>Saya menerjemahkannya menjadi enam blok bangunan: konsep inti, agenda riset, metode dan data bersama, komunitas, pendidikan, dan karya kanonik. Lima blok pertama sudah punya modal awal, dari disertasi sampai jejaring jurnalis sains. Karya kanonik belum ada, dan memang hanya bisa ditulis setelah blok lain berdiri. Urutannya terbagi dalam tiga fase.</p>
+ </div>
+ <div class="en">
+  <p>Fields are not born from one brilliant article. Frickel and Gross (2005) show that intellectual movements succeed when they voice a sharp grievance against the mainstream, attract high-status actors, gain access to spaces of mobilisation such as conferences, journals and degree programmes, and frame their agenda so that it resonates. Health Policy and Systems Research was itself built this way, through shared questions that many people could take up (Sheikh et al., 2011).</p>
+  <p>I translate this into six building blocks: core concepts, a research agenda, shared methods and data, community, teaching, and canonical works. The first five already have some starting capital, from the dissertation to my network of science journalists. The canonical works do not exist yet, and can only be written once the others stand. The order falls into three phases.</p>
+ </div>
+ <figure class="wide"><div class="phases" id="phs"></div></figure>
+</section>
+
+<section class="ch" id="program">
+ <header><span class="num">VI</span><h2><span class="id">Satu program riset, bukan <em>proyek yang terpisah</em></span><span class="en">One research programme, not <em>separate projects</em></span></h2></header>
+ <div class="id">
+  <p>Bidang tidak dibangun dari proyek-proyek lepas. Karena itu saya menata riset sepuluh sampai lima belas tahun ke depan sebagai satu program riset yang menjadi identitas keilmuan saya, dengan nama kerja <i>Politics of Evidence and Knowledge Governance in Health Policy</i>. Program ini memperluas gagasan politik bukti (Parkhurst, 2016) dengan menempatkan media, jurnalisme, dan platform di pusat analisis. Mediasi bukti kesehatan menjadi lensa konseptualnya, sedangkan program ini menjadi rumah empirisnya. Program ini terdiri atas empat kelompok penelitian.</p>
+ </div>
+ <div class="en">
+  <p>Fields are not built from loose projects. I therefore organise the next ten to fifteen years of research as a single programme that serves as my scholarly identity, under the working name <i>Politics of Evidence and Knowledge Governance in Health Policy</i>. It extends the politics of evidence (Parkhurst, 2016) by placing media, journalism and platforms at the centre of analysis. Health evidence mediation is its conceptual lens; the programme is its empirical home. It has four research clusters.</p>
+ </div>
+ <figure class="wide"><div class="clu" id="clu"></div></figure>
+ <div class="id">
+  <p>Agenda ini memperlakukan Indonesia sebagai metode sekaligus laboratorium. Sebagai laboratorium, Indonesia menyediakan data dan kasus. Sebagai metode, Indonesia menjadi titik berangkat untuk merumuskan konsep dan menguji klaim teoretis yang selama ini dibangun terutama dari pengalaman Eropa dan Amerika Utara (Chen, 2010). Beberapa contoh studi:</p>
+  <ol class="q">
+   <li>Studi Indonesia tentang komunikasi kebijakan kesehatan, misalnya vaksinasi, jaminan kesehatan nasional, dan pengendalian tembakau.</li>
+   <li>Studi tentang otoritas ilmiah dan legitimasi pakar dalam perumusan kebijakan kesehatan di Indonesia.</li>
+   <li>Studi tentang cara pemberitaan dan platform digital membingkai determinan sosial kesehatan dan atribusi tanggung jawab atas ketimpangan kesehatan.</li>
+   <li>Studi tentang politik bukti ilmiah dalam kebijakan kesehatan Indonesia: bagaimana bukti dipilih, dipakai, dan dipersoalkan dalam proses kebijakan.</li>
+  </ol>
+  <p>Dengan demikian, Indonesia tidak diperlakukan sebagai kasus tempat teori dari luar diterapkan. Indonesia menjadi cara bertanya: dari sana konsep dirumuskan, lalu diuji untuk menjelaskan persoalan teoretis yang lebih luas.</p>
+ </div>
+ <div class="en">
+  <p>This agenda treats Indonesia as both method and laboratory. As a laboratory, Indonesia supplies data and cases. As a method, it is the starting point for formulating concepts and testing theoretical claims that have been built mainly on European and North American experience (Chen, 2010). Example studies:</p>
+  <ol class="q">
+   <li>Indonesian studies of health policy communication, for example on vaccination, national health insurance and tobacco control.</li>
+   <li>A study of scientific authority and expert legitimacy in Indonesian health policymaking.</li>
+   <li>A study of how news and digital platforms frame the social determinants of health and assign responsibility for health inequality.</li>
+   <li>A study of the politics of scientific evidence in Indonesian health policy: how evidence is selected, used and contested in policymaking.</li>
+  </ol>
+  <p>Indonesia is therefore not a case to which theory from elsewhere is applied. It is a way of asking questions: concepts are formulated from there and then tested against wider theoretical problems.</p>
+ </div>
+</section>
+
+<section class="ch" id="posisi">
+ <header><span class="num">VII</span><h2><span class="id">Identitas <em>akademik</em></span><span class="en">Academic <em>identity</em></span></h2></header>
+ <div class="id">
+  <p>Program riset itu bermuara pada satu spesialisasi yang menjadi identitas akademik saya. Sebagai pertimbangan jangka panjang, bukan target berjadwal, posisinya dirumuskan sebagai berikut.</p>
+ </div>
+ <div class="en">
+  <p>The research programme converges on a single specialisation that forms my academic identity. As a long-term consideration rather than a scheduled target, the position reads as follows.</p>
+ </div>
+ <div class="pos">
+  <div class="t1">Professor of Health Policy</div>
+  <div class="t2">Specialization: Mediated Evidence in Health Policy</div>
+  <p>How scientific evidence, journalism, digital platforms, and political power shape health policymaking and governance.</p>
+ </div>
+ <div class="id"><p>Spesialisasi ini memiliki tiga dimensi yang mengikuti perjalanan bukti, dari tempat ia dibuat sampai tempat ia dipakai.</p></div>
+ <div class="en"><p>The specialisation has three dimensions that follow the journey of evidence, from where it is made to where it is used.</p></div>
+ <figure class="wide"><div class="dims" id="dims"></div></figure>
+ <div class="id">
+  <p>Dimensi kedua, mediasi, adalah tempat kebaruan saya paling kuat karena bersumber langsung dari disertasi. Dimensi pertama dan ketiga menghubungkannya dengan pertanyaan inti kebijakan kesehatan: dari mana bukti memperoleh keabsahan, dan bagaimana ia akhirnya dipakai untuk membenarkan atau menolak sebuah kebijakan.</p>
+  <p>Lima basis keilmuan menopang spesialisasi ini. Kebijakan kesehatan dan tata kelola tetap menjadi rumah disiplin, sedangkan empat basis lainnya menjadi sumber konsep dan metode.</p>
+ </div>
+ <div class="en">
+  <p>The second dimension, mediation, is where my novelty is strongest, because it comes directly from the dissertation. The first and third connect it to the core questions of health policy: where evidence gets its legitimacy, and how it is finally used to justify or reject a policy.</p>
+  <p>Five scholarly foundations support the specialisation. Health policy and governance remains the disciplinary home; the other four supply concepts and methods.</p>
+ </div>
+ <figure class="wide">
+  <div class="scroll"><svg id="base" style="min-width:640px;display:block" viewBox="0 0 860 420" role="img" aria-label="Lima basis keilmuan"></svg></div>
+ </figure>
+ <div class="id">
+  <p>Jabatan fungsional saya saat ini Lektor, dan setiap jenjang berikutnya saya perlakukan sebagai alat untuk membangun bidang, bukan sebagai tujuan.</p>
+ </div>
+ <div class="en">
+  <p>My current rank is Lektor (roughly assistant professor), and I treat each further rank as a tool for building the field, not as a goal.</p>
+ </div>
+</section>
+
+</div>
+<section class="coda">
+ <div class="col">
+  <div class="id">
+   <div class="kick" style="color:var(--acc);margin-bottom:14px">Pernyataan bidang</div>
+   <p class="stm">Saya menekuni dan mengembangkan kebijakan kesehatan dari sudut politik bukti dan tata kelola pengetahuan: bagaimana pengetahuan ilmiah, jurnalisme, institusi media, dan kekuasaan politik membentuk kebijakan dan tata kelola kesehatan.</p>
+   <p>Di pusatnya adalah mediasi bukti kesehatan, yaitu proses ketika bukti memperoleh, kehilangan, atau mengubah otoritasnya dalam perjalanan dari produsen pengetahuan, melalui ruang redaksi, platform digital, dan algoritma, ke meja kebijakan.</p>
+   <p>Rumah disiplin saya adalah kebijakan kesehatan. Komunikasi sains, translasi pengetahuan, jurnalisme serta studi media dan platform, dan antarmuka sains dan kebijakan adalah lensa yang membuat pertanyaan lama di disiplin itu dapat dijawab dengan cara baru. Indonesia menjadi metode dan laboratorium empirisnya, Global South menjadi cakrawala yang lebih luas, dan teori yang relevan secara internasional menjadi tujuannya.</p>
+   <p>Ukuran keberhasilannya sederhana: konsep, data, dan pertanyaan bidang ini dipakai oleh peneliti, jurnalis, dan pembuat kebijakan lain, termasuk mereka yang tidak pernah bekerja bersama saya.</p>
+  </div>
+  <div class="en">
+   <div class="kick" style="color:var(--acc);margin-bottom:14px">Statement of field</div>
+   <p class="stm">I study and develop health policy through the lens of the politics of evidence and knowledge governance: how scientific knowledge, journalism, media institutions and political power shape health policy and governance.</p>
+   <p>At its centre is health evidence mediation, the process by which evidence gains, loses or changes its authority on the way from those who produce knowledge, through newsrooms, digital platforms and algorithms, to the policy table.</p>
+   <p>My disciplinary home is health policy. Science communication, knowledge translation, journalism, media and platform studies, and the science–policy interface are the lenses that let long-standing questions in that discipline be answered in new ways. Indonesia is both method and empirical laboratory, the Global South the wider horizon, and internationally relevant theory the aim.</p>
+   <p>The measure of success is simple: the field's concepts, data and questions are used by other researchers, journalists and policymakers, including those who have never worked with me.</p>
+  </div>
+  <h3 class="sans" style="font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:2.4em 0 1em;font-weight:500"><span class="id">Rujukan</span><span class="en">References</span></h3>
+  <ol class="refs">
+   <li>Briggs, C. L., &amp; Hallin, D. C. (2016). <i>Making health public: How news coverage is remaking media, medicine, and contemporary life</i>. Routledge.</li>
+   <li>Chadwick, A. (2013). <i>The hybrid media system: Politics and power</i>. Oxford University Press. <a href="https://doi.org/10.1093/acprof:oso/9780199759477.001.0001">doi</a></li>
+   <li>Chen, K.-H. (2010). <i>Asia as method: Toward deimperialization</i>. Duke University Press. <a href="https://doi.org/10.1215/9780822391692">doi</a></li>
+   <li>Couldry, N., &amp; Hepp, A. (2016). <i>The mediated construction of reality</i>. Polity.</li>
+   <li>Frickel, S., &amp; Gross, N. (2005). A general theory of scientific/intellectual movements. <i>American Sociological Review, 70</i>(2), 204–232. <a href="https://doi.org/10.1177/000312240507000202">doi</a></li>
+   <li>Gollust, S. E., Fowler, E. F., &amp; Niederdeppe, J. (2019). Television news coverage of public health issues and implications for public health policy and practice. <i>Annual Review of Public Health, 40</i>, 167–185. <a href="https://doi.org/10.1146/annurev-publhealth-040218-044017">doi</a></li>
+   <li>Hepp, A. (2020). <i>Deep mediatization</i>. Routledge. <a href="https://doi.org/10.4324/9781351064903">doi</a></li>
+   <li>Hjarvard, S. (2008). The mediatization of society: A theory of the media as agents of social and cultural change. <i>Nordicom Review, 29</i>(2), 105–134. <a href="https://doi.org/10.1515/nor-2017-0181">doi</a></li>
+   <li>Könneker, C. (2017). Wissenschaftskommunikation in vernetzten Öffentlichkeiten. In H. Bonfadelli, B. Fähnrich, C. Lüthje, J. Milde, M. Rhomberg, &amp; M. S. Schäfer (Eds.), <i>Forschungsfeld Wissenschaftskommunikation</i> (pp. 453–476). Springer VS. <a href="https://doi.org/10.1007/978-3-658-12898-2_24">doi</a></li>
+   <li>Neuberger, C., Bartsch, A., Fröhlich, R., Hanitzsch, T., Reinemann, C., &amp; Schindler, J. (2023). The digital transformation of knowledge order: A model for the analysis of the epistemic crisis. <i>Annals of the International Communication Association, 47</i>(2), 180–201. <a href="https://doi.org/10.1080/23808985.2023.2169950">doi</a></li>
+   <li>Parkhurst, J. (2016). <i>The politics of evidence: From evidence-based policy to the good governance of evidence</i>. Routledge. <a href="https://doi.org/10.4324/9781315675008">doi</a></li>
+   <li>Peters, H. P. (2013). Gap between science and media revisited: Scientists as public communicators. <i>PNAS, 110</i>(Suppl. 3), 14102–14109. <a href="https://doi.org/10.1073/pnas.1212745110">doi</a></li>
+   <li>Poell, T., Nieborg, D., &amp; van Dijck, J. (2019). Platformisation. <i>Internet Policy Review, 8</i>(4). <a href="https://doi.org/10.14763/2019.4.1425">doi</a></li>
+   <li>Ridlo, I. A. (2020). Pandemi COVID-19 dan tantangan kebijakan kesehatan mental di Indonesia. <i>INSAN Jurnal Psikologi dan Kesehatan Mental, 5</i>(2), 162–171. <a href="https://doi.org/10.20473/jpkm.v5i22020.162-171">doi</a></li>
+   <li>Ridlo, I. A. (2023). Frequency and specificity of health issues in local political campaigns. <i>International Journal of Health Governance, 28</i>(4), 368–382. <a href="https://doi.org/10.1108/IJHG-03-2023-0034">doi</a></li>
+   <li>Ridlo, I. A. (2024). What is the role of journalism in the political advocacy of health policy in Indonesia? <i>Jurnal Administrasi Kesehatan Indonesia, 12</i>(1), 4–10. <a href="https://doi.org/10.20473/jaki.v12i1.2024.4-10">doi</a></li>
+   <li>Ridlo, I. A. (2026). Can science and journalism be mutually reflexive? A Global South perspective. <i>Observatorio (OBS*), 20</i>(2). <a href="https://doi.org/10.15847/obs20262830">doi</a></li>
+   <li>Ridlo, I. A. (in preparation). <i>Negotiating science evidence: Scientist–journalist relations and knowledge mediation in Indonesia’s pandemic science communication</i> [Doctoral dissertation, Ludwig-Maximilians-Universität München].</li>
+   <li>Sheikh, K., Gilson, L., Agyepong, I. A., Hanson, K., Ssengooba, F., &amp; Bennett, S. (2011). Building the field of health policy and systems research: Framing the questions. <i>PLoS Medicine, 8</i>(8), e1001073. <a href="https://doi.org/10.1371/journal.pmed.1001073">doi</a></li>
+   <li>Strömbäck, J. (2008). Four phases of mediatization: An analysis of the mediatization of politics. <i>The International Journal of Press/Politics, 13</i>(3), 228–246. <a href="https://doi.org/10.1177/1940161208319097">doi</a></li>
+   <li>van Dijck, J., Poell, T., &amp; de Waal, M. (2018). <i>The platform society: Public values in a connective world</i>. Oxford University Press. <a href="https://doi.org/10.1093/oso/9780190889760.001.0001">doi</a></li>
+   <li>Weingart, P. (1998). Science and the media. <i>Research Policy, 27</i>(8), 869–879. <a href="https://doi.org/10.1016/S0048-7333(98)00096-1">doi</a></li>
+   <li>Zein, R. A., Putri, N. K., &amp; Ridlo, I. A. (2020). Do justice and trust affect acceptability of Indonesian social health insurance policy? <i>International Journal of Health Governance, 25</i>(1), 78–92. <a href="https://doi.org/10.1108/IJHG-05-2019-0028">doi</a></li>
+  </ol>
+  <p class="lic sans" style="font-size:13.5px;line-height:1.5;color:var(--mute);margin-top:2.4em;padding-top:1.2em;border-top:1px solid var(--rule)"><span class="id">© 2026 Ilham Akhsanu Ridlo. Dokumen ini dilisensikan di bawah <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.id" rel="license">Creative Commons Atribusi-NonKomersial-TanpaTurunan 4.0 Internasional (CC BY-NC-ND 4.0)</a>. Dokumen ini boleh disalin dan dibagikan dalam bentuk utuh tanpa perubahan, dengan mencantumkan nama penulis, dan tidak untuk tujuan komersial. Dokumen ini tidak boleh diubah, diadaptasi, diterjemahkan, atau dijadikan karya turunan dalam bentuk apa pun tanpa izin tertulis penulis.</span><span class="en">© 2026 Ilham Akhsanu Ridlo. This document is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)</a>. You may copy and share it in complete and unaltered form, with attribution to the author, for non-commercial purposes. It may not be modified, adapted, translated or used to create derivative works in any form without the author's written permission.</span></p>
+ </div>
+</section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const root=document.documentElement;
+const setLang=l=>{root.dataset.lang=l;root.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('ehm-lang',l)}catch(e){};drawGap()};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+const L=()=>root.dataset.lang;
+const T=(id,en)=>L()==='en'?en:id;
+
+/* hero flow */
+const cv=$('flow'),cx=cv.getContext('2d');let W=0,H=0,dpr=1,parts=[],t=0;
+const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight-40;cv.width=W*dpr;cv.height=(H+40)*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const spawn=x=>({x:x??rnd(-40,0),y:rnd(.12,.92),v:rnd(.0011,.0019),r:rnd(2.2,3.6),fate:Math.random(),a:1,ty:0});
+const step=()=>{if(parts.length<70&&Math.random()<.5)parts.push(spawn());
+ for(const p of parts){p.x+=p.v*W;const u=p.x/W;
+  if(u>.38&&u<.62){if(p.fate<.3){p.a-=.02}else if(p.fate<.7){p.y+=(.5-p.y)*.035;p.r=Math.max(1.4,p.r*.992)}else{p.r=Math.min(6.5,p.r*1.012)}}
+  if(u>.62&&p.fate>=.3&&p.fate<.7){p.y+=(.5+(p.fate-.5)*.6-p.y)*.02}
+  if(u>.9)p.a-=.03}
+ parts=parts.filter(p=>p.a>0&&p.x<W+20)};
+const draw=()=>{cx.clearRect(0,0,W,H+40);
+ cx.fillStyle='rgba(244,163,135,.10)';cx.fillRect(W*.38,0,W*.24,H+40);
+ cx.strokeStyle='rgba(244,163,135,.45)';cx.setLineDash([3,6]);cx.beginPath();cx.moveTo(W*.38,0);cx.lineTo(W*.38,H+40);cx.moveTo(W*.62,0);cx.lineTo(W*.62,H+40);cx.stroke();cx.setLineDash([]);
+ for(const p of parts){const u=p.x/W;const hot=u>.38&&p.fate>=.7;const cmp=u>.38&&p.fate>=.3&&p.fate<.7;
+  cx.globalAlpha=Math.max(0,p.a);cx.fillStyle=hot?'#f4a387':cmp?'#a9cfcc':'#eef5f3';
+  cx.beginPath();cx.arc(p.x,p.y*H,p.r,0,7);cx.fill()}
+ cx.globalAlpha=1};
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+const run=()=>{step();draw();if(!still.matches&&!document.hidden)requestAnimationFrame(run);else paused=true};
+let paused=false;
+size();for(let i=0;i<60;i++)parts.push(spawn(rnd(0,W)));for(let i=0;i<500;i++)step();draw();
+if(!still.matches)requestAnimationFrame(run);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&paused&&!still.matches){paused=false;requestAnimationFrame(run)}});
+new ResizeObserver(()=>{size();draw()}).observe(cv);
+
+/* gap diagram */
+function drawGap(){const g=$('gap');const ink='var(--ink)',mu='var(--mute)',te='var(--teal)',ac='var(--acc)';
+ g.innerHTML=`<title>${T('Diagram kesenjangan antara studi komunikasi sains dan media dan studi kebijakan berbasis bukti','Diagram of the gap between science communication and media studies and evidence-informed policy studies')}</title>
+ <rect x="0" y="40" width="300" height="150" fill="${te}" fill-opacity=".12"/><rect x="560" y="40" width="300" height="150" fill="${te}" fill-opacity=".12"/>
+ <path d="M300 40 V190 M560 40 V190" stroke="${te}" stroke-width="2"/>
+ <text x="16" y="66" font-size="17" fill="${ink}" font-weight="600">${T('Komunikasi sains,','Science communication,')}</text>
+ <text x="16" y="88" font-size="17" fill="${ink}" font-weight="600">${T('media, dan ruang digital','media and digital studies')}</text>
+ <text x="16" y="114" font-size="14" fill="${mu}">${T('bukti ilmiah di media dan platform','science in the media and on platforms')}</text>
+ <text x="16" y="172" font-size="14" fill="${te}">${T('berhenti di publik, jarang ke kebijakan','stops at the public, rarely at policy')} →</text>
+ <text x="844" y="72" text-anchor="end" font-size="17" fill="${ink}" font-weight="600">${T('Studi kebijakan berbasis bukti','Evidence-informed policy studies')}</text>
+ <text x="844" y="96" text-anchor="end" font-size="14" fill="${mu}">${T('pemakaian bukti oleh pembuat kebijakan','how policymakers use evidence')}</text>
+ <text x="844" y="172" text-anchor="end" font-size="14" fill="${te}">← ${T('media sebagai latar','media as background')}</text>
+ <path d="M312 115 C380 70, 480 160, 548 115" fill="none" stroke="${ac}" stroke-width="2.5" stroke-dasharray="7 6"/>
+ <text x="430" y="70" text-anchor="middle" font-size="16" fill="${ac}" font-weight="600">${T('Mediasi bukti kesehatan','Health evidence mediation')}</text>
+ <text x="430" y="166" text-anchor="middle" font-size="13.5" fill="${mu}">${T('redaksi, platform, algoritma,','newsrooms, platforms, algorithms,')}</text>
+ <text x="430" y="184" text-anchor="middle" font-size="13.5" fill="${mu}">${T('kompresi, otoritas','compression, authority')}</text>
+ <text x="430" y="226" text-anchor="middle" font-size="13" fill="${mu}" letter-spacing="1.5">${T('BASIS DATA GLOBAL NORTH DI KEDUA TEPI · GLOBAL SOUTH DI TENGAH','GLOBAL NORTH DATA ON BOTH SHORES · GLOBAL SOUTH IN THE MIDDLE')}</text>`}
+drawGap();
+
+/* typology */
+const ty=[['Transmisi','Transmission','ilmuwan menyampaikan, jurnalis meneruskan','scientist supplies, journalist relays','tx'],['Simbiosis','Symbiosis','saling membutuhkan sumber dan panggung','each needs the other’s source or stage','sy'],['Konflik','Conflict','norma dan tempo kedua profesi berbenturan','norms and tempos collide','cf'],['Negosiasi','Negotiation','makna bukti ditawar sebelum terbit','what the evidence means is bargained','ng'],['Akuntabilitas','Accountability','jurnalis menguji klaim ilmuwan','journalist scrutinises the scientist','ac'],['Konvergensi epistemik','Epistemic convergence','keduanya bergerak ke pemahaman bersama','both move toward shared understanding','ec']];
+const glyph=k=>{const n=(x,l,f)=>`<circle cx="${x}" cy="32" r="13" fill="${f?'var(--teal)':'var(--paper)'}" stroke="var(--teal)" stroke-width="2"/><text x="${x}" y="37" text-anchor="middle" font-size="13" font-weight="600" fill="${f?'var(--paper)':'var(--teal)'}">${l}</text>`;
+ const S=L()==='en'?'S':'I';const a='var(--acc)';
+ const m={tx:`<path d="M66 32 H128" stroke="${a}" stroke-width="2" marker-end="url(#m)"/>`,
+ sy:`<path d="M66 26 H128" stroke="${a}" stroke-width="2" marker-end="url(#m)"/><path d="M134 38 H72" stroke="${a}" stroke-width="2" marker-end="url(#m)"/>`,
+ cf:`<path d="M66 32 l10 -10 l10 20 l10 -20 l10 20 l10 -20 l10 10" fill="none" stroke="${a}" stroke-width="2"/>`,
+ ng:`<path d="M66 32 H96 M104 32 H134" stroke="${a}" stroke-width="2"/><rect x="92" y="24" width="16" height="16" fill="${a}" transform="rotate(45 100 32)"/>`,
+ ac:`<path d="M134 32 H72" stroke="${a}" stroke-width="2" marker-end="url(#m)"/><circle cx="62" cy="32" r="19" fill="none" stroke="${a}" stroke-dasharray="3 3"/>`,
+ ec:''}[k];
+ if(k==='ec')return `<circle cx="88" cy="32" r="13" fill="var(--teal)" fill-opacity=".5"/><circle cx="112" cy="32" r="13" fill="var(--teal)" fill-opacity=".5"/><text x="100" y="37" text-anchor="middle" font-size="12" font-weight="600" fill="var(--paper)">${S}J</text>`;
+ return m+n(52,S,1)+n(148,'J',0)};
+const drawTyp=()=>{$('typ').innerHTML=ty.map(([i,e,gi,ge,k])=>`<div><svg viewBox="0 0 200 64" aria-hidden="true"><defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker></defs>${glyph(k)}</svg><b>${T(i,e)}</b><small>${T(gi,ge)}</small></div>`).join('')};
+
+/* phases */
+const ph=[['2027–2028','Merumuskan','Formulate',[['Artikel fondasi yang menamai bidang, di jurnal kebijakan kesehatan','A foundational article naming the field, in a health policy journal'],['Dataset rintisan berita dan kebijakan, satu kasus','A pilot news–policy dataset on one case']],['Artikel fondasi diterima; dataset rintisan terbuka','Foundational article accepted; pilot dataset public'],1,.95],
+['2029–2031','Memobilisasi','Mobilise',[['Pengembangan riset dan jejaring','Research and network development'],['Panel tetap di konferensi komunikasi dan sistem kesehatan','A standing panel at communication and health systems conferences'],['Jaringan Asia Tenggara; mata kuliah percontohan','A Southeast Asian network; a pilot course']],['Peneliti di luar jejaring mulai memakai konsep atau data','Researchers outside the network start using the concepts or data'],0,.6],
+['2032–2036','Melembagakan','Institutionalise',[['Buku suntingan yang memetakan bidang, lalu monografi','An edited volume mapping the field, then a monograph'],['Bidang menjadi pilar riset Chair of Health Policy','The field becomes a research pillar of the Chair of Health Policy'],['Lokakarya berkala dan kader penerus','Regular workshops and successors']],['Bidang bertahan tanpa saya sebagai penulis setiap karya','The field survives without me as author of every work'],0,.3]];
+const drawPh=()=>{$('phs').innerHTML=ph.map(([w,i,e,l,g,now,o])=>`<div class="${now?'now':''}"><div class="bar" style="--o:${o}"></div><div class="w">${w}</div><h3>${T(i,e)}</h3><ul>${l.map(x=>`<li>${T(x[0],x[1])}</li>`).join('')}</ul><div class="g"><b>${T('Gerbang','Gate')}:</b> ${T(g[0],g[1])}</div></div>`).join('')};
+
+/* clusters */
+const clu=[['Media and Health Policy','Bagaimana media membentuk agenda kebijakan kesehatan?','How do the media shape the health policy agenda?'],['Science and Policy Interface','Bagaimana bukti ilmiah masuk ke proses kebijakan?','How does scientific evidence enter the policy process?'],['Health Governance and Accountability','Bagaimana media dan pengetahuan publik mengawasi institusi kesehatan?','How do the media and public knowledge hold health institutions to account?'],['Epistemic Authority in Health','Siapa yang memiliki otoritas menentukan pengetahuan kesehatan yang dianggap sah?','Who has the authority to decide which health knowledge counts as legitimate?']];
+const drawC=()=>{$('clu').innerHTML=clu.map(([n,i,e],k)=>`<div><i>${T('KLASTER','CLUSTER')} ${k+1}</i><b>${n}</b><span>${T(i,e)}</span></div>`).join('')};
+/* eco */
+const eco=[['Logika media','Media logic','mediatisasi','mediatization',[['nilai berita','news values'],['visibilitas','visibility'],['personalisasi','personalisation'],['tempo','tempo']]],['Logika platform','Platform logic','platformisasi','platformization',[['datafikasi','datafication'],['seleksi algoritmik','algorithmic selection'],['komodifikasi','commodification'],['moderasi konten','content moderation']]],['Aktor perantara','Intermediaries','sistem media hibrida','hybrid media system',[['jurnalis dan redaksi','journalists and newsrooms'],['ilmuwan-influencer','scientist-influencers'],['kreator konten kesehatan','health content creators'],['humas lembaga dan pemerintah','institutional and government PR'],['pemeriksa fakta','fact-checkers']]]];
+const drawE=()=>{$('eco').innerHTML=eco.map(([a,b,c,d,ch],k)=>`<div class="r"><div class="h"><b>${T(a,b)}</b><small>${T(c,d)}</small></div><div class="c">${ch.map(([x,y])=>`<span${k===2&&x.startsWith('jurnalis')?' class="j"':''}>${T(x,y)}</span>`).join('')}</div></div>`).join('')};
+/* dims */
+const dims=[['Production of knowledge','Bagaimana pengetahuan kesehatan diproduksi dan divalidasi?','How is health knowledge produced and validated?'],['Mediation of knowledge','Bagaimana jurnalisme, media, dan platform digital menerjemahkan, mengubah, dan mendistribusikan pengetahuan?','How do journalism, media and digital platforms translate, transform and distribute knowledge?'],['Mobilization of knowledge','Bagaimana pengetahuan tersebut digunakan dalam advokasi, legitimasi, dan pengambilan keputusan kebijakan?','How is that knowledge used in advocacy, legitimation and policy decisions?']];
+const drawD=()=>{$('dims').innerHTML=dims.map(([n,i,e],k)=>`<div class="${k===1?'hot':''}"><i>${T('DIMENSI','DIMENSION')} ${k+1}</i><b>${n}</b><span>${T(i,e)}</span>${k===1?`<em>${T('inti disertasi','dissertation core')}</em>`:''}</div>`).join('')};
+/* bases */
+const drawB=()=>{const s=$('base');const C=[430,215];
+ const B=[['Health Policy and Governance',T('rumah disiplin','disciplinary home'),430,42,1,430,84],['Science Communication','',140,150,0,235,160],['Knowledge Translation','',720,150,0,625,160],['Journalism, Media and Platform Studies','',190,370,0,240,348],['Science and Policy Interface','',670,370,0,620,348]];
+ s.innerHTML=B.map(([n,d,x,y,h,lx,ly])=>`<path stroke-linecap="round" d="M${C[0]} ${C[1]} L${lx} ${ly}" stroke="var(--teal)" stroke-width="${h?3:1.5}" stroke-dasharray="${h?'':'5 5'}"/><text x="${x}" y="${y}" text-anchor="middle" font-size="18" font-weight="600" fill="var(--ink)">${n}</text>${d?`<text x="${x}" y="${y+22}" text-anchor="middle" font-size="14" fill="var(--acc)">${d}</text>`:''}`).join('')+
+ `<ellipse cx="430" cy="215" rx="128" ry="60" fill="var(--teal)"/><text x="430" y="210" text-anchor="middle" font-size="17" fill="var(--paper)" font-weight="600">Mediated Evidence</text><text x="430" y="232" text-anchor="middle" font-size="17" fill="var(--paper)" font-weight="600">in Health Policy</text>`};
+
+/* actors (Konneker 2017, adapted) */
+const drawA=()=>{const g=$('act');const te='var(--teal)',ac='var(--acc)',ink='var(--ink)',mu='var(--mute)';
+ const box=(cx,cy,w,h,t1,t2,fill,col,tc)=>`<rect x="${cx-w/2}" y="${cy-h/2}" width="${w}" height="${h}" rx="8" fill="${fill}" stroke="${col}" stroke-width="1.6"/><text x="${cx}" y="${cy+(t2?-3:5)}" text-anchor="middle" font-size="16" font-weight="600" fill="${tc||ink}">${t1}</text>${t2?`<text x="${cx}" y="${cy+16}" text-anchor="middle" font-size="12.5" fill="${tc||mu}">${t2}</text>`:''}`;
+ const P=[T('Ilmuwan-influencer','Scientist-influencers'),T('Kreator konten kesehatan','Health content creators'),T('Blogger, YouTuber, podcaster','Bloggers, YouTubers, podcasters'),T('Pemeriksa fakta','Fact-checkers'),T('Politisi dan advokat','Politicians and advocates')];
+ g.innerHTML=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="${te}"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="${ac}"/></marker></defs>
+ <rect x="14" y="40" width="300" height="250" rx="10" fill="${te}" fill-opacity=".08" stroke="${te}" stroke-opacity=".35"/>
+ <text x="30" y="64" font-size="12.5" letter-spacing="1.5" fill="${te}" font-weight="600">${T('SISTEM SAINS','SCIENCE SYSTEM')}</text>
+ <rect x="336" y="232" width="290" height="222" rx="10" fill="none" stroke="${mu}" stroke-dasharray="6 5"/>
+ <text x="352" y="256" font-size="12.5" letter-spacing="1.5" fill="${mu}" font-weight="600">${T('LAPISAN PLATFORM','PLATFORM LAYER')}</text>
+ <text x="352" y="274" font-size="12.5" fill="${mu}">${T('seleksi algoritmik, datafikasi','algorithmic selection, datafication')}</text>
+ ${P.map((p,k)=>`<rect x="356" y="${286+k*32}" width="250" height="26" rx="13" fill="var(--paper)" stroke="${te}" stroke-opacity=".5"/><text x="481" y="${304+k*32}" text-anchor="middle" font-size="13.5" fill="${ink}">${p}</text>`).join('')}
+ <path d="M164 124 V196" stroke="${te}" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+ <path d="M264 110 H350" stroke="${te}" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+ <path d="M264 205 L372 136" stroke="${te}" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+ <path d="M164 87 C260 14, 600 14, 704 148" fill="none" stroke="${te}" stroke-width="1.6" marker-end="url(#ah)"/>
+ <path d="M534 118 L636 160" stroke="${te}" stroke-width="1.6" marker-end="url(#ah)"/>
+ <path d="M264 226 L636 182" stroke="${te}" stroke-width="1.6" marker-end="url(#ah)"/>
+ <path d="M626 300 C650 270, 660 240, 676 202" fill="none" stroke="${ac}" stroke-width="1.8" marker-end="url(#aa)"/>
+ <path d="M626 400 C640 390, 648 386, 654 384" fill="none" stroke="${ac}" stroke-width="1.8" marker-end="url(#aa)"/>
+ <path d="M736 204 V344" stroke="${ac}" stroke-width="2" stroke-dasharray="6 5" marker-start="url(#aa)" marker-end="url(#aa)"/>
+ <path d="M534 126 C600 140, 634 190, 636 250 S640 340, 652 356" fill="none" stroke="${ac}" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#aa)"/>
+ ${box(164,104,200,46,T('Ilmuwan','Scientists'),T('yang berkomunikasi','who communicate'),'var(--paper)',te)}
+ ${box(164,218,200,46,T('Humas lembaga riset','Research PR'),T('dan pemerintah','and government'),'var(--paper)',te)}
+ ${box(442,110,184,46,T('Jurnalis','Journalists'),T('di luar sistem sains','outside the science system'),'var(--paper)',te)}
+ ${box(736,174,180,56,T('Masyarakat','Society'),T('publik dan warga','publics and citizens'),'var(--paper)',ink)}
+ ${box(746,374,184,56,T('Pembuat kebijakan','Policymakers'),T('tujuan bukti','where evidence lands'),ac,ac,'var(--paper)')}
+
+ <line x1="16" y1="462" x2="40" y2="462" stroke="${te}" stroke-width="2"/><text x="48" y="466" font-size="12.5" fill="${mu}">${T('model Könneker (2017)','Könneker (2017) model')}</text>
+ <line x1="196" y1="462" x2="220" y2="462" stroke="${ac}" stroke-width="2" stroke-dasharray="6 4"/><text x="228" y="466" font-size="12.5" fill="${mu}">${T('adaptasi: platform dan kebijakan','adaptation: platform and policy')}</text>`};
+drawA();
+const all=()=>{drawA();drawGap();drawTyp();drawPh();drawC();drawD();drawB();drawE()};
+const _set=setLang;
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',all));
+let saved=null;try{saved=localStorage.getItem('ehm-lang')}catch(e){}
+if(saved==='en')setLang('en');
+all();
+}
+</script>
+</body>
+</html>
